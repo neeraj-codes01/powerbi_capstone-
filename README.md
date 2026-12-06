@@ -13,7 +13,7 @@
 |---|---|
 | Neeraj | 2601940018 |
 | Rakhi | 2601940038 |
-| Pankaj Soni | To be confirmed |
+| Pankaj Soni | 2601940058 |
 
 ## 📌 Project Overview
 
